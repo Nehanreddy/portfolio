@@ -1,7 +1,9 @@
 import project1 from "../assets/projects/project-1.png";
 import project2 from "../assets/projects/project-2.png";
 import project3 from "../assets/projects/project-3.png";
-import project4 from "../assets/projects/project-4.png"
+import project4 from "../assets/projects/project-4.png";
+import project5 from "../assets/projects/project-5.png";
+import project6 from "../assets/projects/project-6.avif";
 
 export const HERO_CONTENT = `
   I am Loka Nehan Reddy, a B.Tech Computer Science Engineering (IoT) student at Shiv Nadar University, Chennai.
@@ -75,6 +77,23 @@ export const PROJECTS = [
     Built to optimize supply chain management and reduce human intervention. Ideal for FMCG and retail applications.`,
     technologies: ["NodeMCU", "Arduino", "React", "Firebase", "Embedded C", "Ultrasonic Sensors", "SMTP", "IoT"],
   },
+  {
+    title: "HandyConnect",
+    image: project5,
+    description: `Built a web platform to connect users with nearby home service providers like plumbers and electricians.
+    Implemented real-time service booking, location-based matching, and role-based access control.
+    Used MongoDB for storage, integrated secure authentication, and enabled service listings and worker profiles.`,
+    technologies: ["React.js", "MongoDB", "Node.js", "Express.js", "Cloudinary"],
+    
+  },
+  {
+    title: "College Cognito – AI-Powered College Info Assistant",
+    image: project6,
+    description: `Built a full-stack RAG system that answers college-related queries by semantically searching document chunks.
+    Used document parsing, chunking, FAISS-based vector search, and Groq’s LLM to provide precise, source-cited answers.
+    Integrated a modern React UI with suggestions, relevance stats, and document traceability for better user experience.`,
+    technologies: ["FastAPI", "React.js", "FAISS", "Groq", "SentenceTransformers"],
+  },
 ];
 
 export const CONTACT = {
@@ -98,4 +117,3 @@ export const WORK_EXPERIENCE = [
     technologies: ["Reactjs", "Nodejs", "MongoDB", "Expressjs", "WordPress", "JavaScript", "CSS"],
   },
 ];
-
